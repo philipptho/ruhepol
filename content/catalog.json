@@ -1,0 +1,537 @@
+{
+  "categories": [
+    {
+      "id": "fokus",
+      "title": "Fokus",
+      "sub": "Konzentriert arbeiten"
+    },
+    {
+      "id": "akut",
+      "title": "Runterfahren",
+      "sub": "Wenn der Kopf zu laut ist"
+    },
+    {
+      "id": "schlaf",
+      "title": "Einschlafen",
+      "sub": "Abends abschalten"
+    },
+    {
+      "id": "klar",
+      "title": "Klar denken",
+      "sub": "Entscheiden und reflektieren"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "fokus",
+      "cat": "fokus",
+      "type": "audio",
+      "def": 10,
+      "title": "Fokus-Training",
+      "tagline": "Atem zählen, abschweifen, zurückkommen. Deine tägliche Kernübung.",
+      "how": "Du zählst Atemzüge von eins bis zehn. Sobald du merkst, dass du abgeschweift bist, fängst du wieder bei eins an. Das Zurückkommen ist die eigentliche Übung.",
+      "why": "In einer kleinen Studie verbesserten 13 Minuten geführte Meditation pro Tag Aufmerksamkeit, Arbeitsgedächtnis und Stimmung von Ungeübten, allerdings erst nach 8 Wochen, nach 4 Wochen noch nicht. Ein zweiwöchiger Achtsamkeitskurs senkte bei Studierenden das Abschweifen und verbesserte ein Leseverständnis-Ergebnis. Bei Soldaten hing etwa 12 Minuten Üben an den meisten Tagen mit stabilerem Arbeitsgedächtnis zusammen; das ist ein Zusammenhang, kein Beweis. Ehrlich eingeordnet: Es sind einzelne kleine Studien, und eine Meta-Analyse von 2025 fand bei Studierenden keinen gesicherten Effekt auf das Arbeitsgedächtnis. Rechne mit Wochen, nicht mit Tagen.",
+      "evidence": "vorläufig",
+      "sources": [
+        "Basso et al. 2019, Behavioural Brain Research 356:208–220",
+        "Mrazek et al. 2013, Psychological Science 24(5):776–781",
+        "Jha et al. 2010, Emotion 10(1):54–64",
+        "Meta-Analyse 2025, Applied Cognitive Psychology, doi:10.1002/acp.70056"
+      ],
+      "variants": [
+        {
+          "audio": "fokus-5",
+          "script": "fokus",
+          "vars": {
+            "min": 5
+          },
+          "min": 5
+        },
+        {
+          "audio": "fokus-10",
+          "script": "fokus",
+          "vars": {
+            "min": 10
+          },
+          "min": 10
+        },
+        {
+          "audio": "fokus-13",
+          "script": "fokus",
+          "vars": {
+            "min": 13
+          },
+          "min": 13
+        },
+        {
+          "audio": "fokus-20",
+          "script": "fokus",
+          "vars": {
+            "min": 20
+          },
+          "min": 20
+        }
+      ]
+    },
+    {
+      "id": "fokus-primer",
+      "cat": "fokus",
+      "type": "audio",
+      "def": 3,
+      "title": "Fokus-Primer",
+      "tagline": "Direkt vor einem Arbeitsblock: eine Aufgabe, ein Wenn-Dann-Plan.",
+      "how": "Du benennst die eine Aufgabe, sammelst dich kurz über den Atem und legst fest, was du tust, wenn der Impuls zur Ablenkung kommt.",
+      "why": "Wenn-Dann-Pläne („Wenn X passiert, dann tue ich Y“) gehören zu den am besten untersuchten Techniken der Selbststeuerung: Eine Meta-Analyse über 94 Tests mit rund 8.500 Personen fand einen mittleren bis großen Effekt auf das Erreichen von Zielen. Speziell für das Abschirmen gegen Ablenkung ist der Effekt ähnlich groß, stützt sich aber auf wenige Studien. Das kurze Atemzählen davor dient nur dem Sammeln.",
+      "evidence": "gut belegt (Wenn-Dann-Pläne), mittel (gegen Ablenkung)",
+      "sources": [
+        "Gollwitzer & Sheeran 2006, Advances in Experimental Social Psychology 38:69–119",
+        "Achtziger, Gollwitzer & Sheeran 2008, Personality and Social Psychology Bulletin 34(3):381–393"
+      ],
+      "variants": [
+        {
+          "audio": "fokus-primer-2",
+          "script": "fokus-primer",
+          "vars": {
+            "min": 2
+          },
+          "min": 2
+        },
+        {
+          "audio": "fokus-primer-3",
+          "script": "fokus-primer",
+          "vars": {
+            "min": 3
+          },
+          "min": 3
+        },
+        {
+          "audio": "fokus-primer-5",
+          "script": "fokus-primer",
+          "vars": {
+            "min": 5
+          },
+          "min": 5
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "cat": "fokus",
+      "type": "audio",
+      "def": 2,
+      "title": "Reset zwischen Terminen",
+      "tagline": "Das letzte Gespräch loslassen, bevor das nächste beginnt.",
+      "how": "Ein paar langsame Atemzüge mit dem Ton, dann eine einzige Frage: Worum geht es als Nächstes?",
+      "why": "Langsames Atmen mit etwa sechs Atemzügen pro Minute erhöht während der Übung messbar die Herzfrequenzvariabilität, ein Zeichen für die Aktivität des beruhigenden Teils des Nervensystems. Ehrlich eingeordnet: Der Effekt direkt nach einer einzelnen kurzen Einheit ist klein. Der Reset ist vor allem ein bewusster Schnitt zwischen zwei Terminen.",
+      "evidence": "mittel",
+      "sources": [
+        "Laborde et al. 2022, Neuroscience & Biobehavioral Reviews 138:104711"
+      ],
+      "variants": [
+        {
+          "audio": "reset-1",
+          "script": "reset",
+          "vars": {
+            "min": 1
+          },
+          "min": 1
+        },
+        {
+          "audio": "reset-2",
+          "script": "reset",
+          "vars": {
+            "min": 2
+          },
+          "min": 2
+        },
+        {
+          "audio": "reset-3",
+          "script": "reset",
+          "vars": {
+            "min": 3
+          },
+          "min": 3
+        }
+      ]
+    },
+    {
+      "id": "seufzen",
+      "cat": "akut",
+      "type": "audio",
+      "def": 3,
+      "title": "Zyklisches Seufzen",
+      "tagline": "Zweimal ein, lang aus. Beruhigt den Atem in wenigen Minuten.",
+      "how": "Durch die Nase einatmen, kurz nachatmen, dann lang durch den Mund ausatmen. Der Ton und der Kreis geben das Tempo vor.",
+      "why": "In einer Studie mit 108 Teilnehmenden hob fünf Minuten zyklisches Seufzen pro Tag über einen Monat die positive Stimmung stärker als Achtsamkeitsmeditation und senkte die Atemfrequenz. Bei Angst, Herzfrequenzvariabilität und Schlaf gab es keinen Unterschied zwischen den Gruppen. Ehrlich eingeordnet: eine einzelne, explorative Studie mit kleinen Gruppen.",
+      "evidence": "vorläufig",
+      "sources": [
+        "Balban et al. 2023, Cell Reports Medicine 4(1):100895"
+      ],
+      "variants": [
+        {
+          "audio": "seufzen-1",
+          "script": "seufzen",
+          "vars": {
+            "min": 1
+          },
+          "min": 1
+        },
+        {
+          "audio": "seufzen-3",
+          "script": "seufzen",
+          "vars": {
+            "min": 3
+          },
+          "min": 3
+        },
+        {
+          "audio": "seufzen-5",
+          "script": "seufzen",
+          "vars": {
+            "min": 5
+          },
+          "min": 5
+        }
+      ]
+    },
+    {
+      "id": "resonanz",
+      "cat": "akut",
+      "type": "audio",
+      "def": 5,
+      "title": "Resonanzatmung",
+      "tagline": "Vier Sekunden ein, sechs aus. Kaum Worte, nur Rhythmus.",
+      "how": "Sechs Atemzüge pro Minute, geführt vom Ton. Funktioniert auch mit offenen Augen am Schreibtisch.",
+      "why": "Eine Meta-Analyse über 223 Studien zeigt: Langsames Atmen erhöht die Herzfrequenzvariabilität während der Übung deutlich, nach regelmäßigem Training bleibt ein kleinerer Effekt bestehen. Ob man sich dadurch auch zuverlässig ruhiger fühlt, ist schwächer belegt, und die meisten Studien haben methodische Schwächen. Deshalb misst die App bei dir nach, ob es wirkt.",
+      "evidence": "gut belegt (Körperreaktion), mittel (anhaltende Wirkung)",
+      "sources": [
+        "Laborde et al. 2022, Neuroscience & Biobehavioral Reviews 138:104711",
+        "Zaccaro et al. 2018, Frontiers in Human Neuroscience 12:353"
+      ],
+      "variants": [
+        {
+          "audio": "resonanz-3",
+          "script": "resonanz",
+          "vars": {
+            "min": 3
+          },
+          "min": 3
+        },
+        {
+          "audio": "resonanz-5",
+          "script": "resonanz",
+          "vars": {
+            "min": 5
+          },
+          "min": 5
+        },
+        {
+          "audio": "resonanz-10",
+          "script": "resonanz",
+          "vars": {
+            "min": 10
+          },
+          "min": 10
+        },
+        {
+          "audio": "resonanz-15",
+          "script": "resonanz",
+          "vars": {
+            "min": 15
+          },
+          "min": 15
+        }
+      ]
+    },
+    {
+      "id": "parken",
+      "cat": "akut",
+      "type": "audio",
+      "def": 6,
+      "title": "Gedanken parken",
+      "tagline": "Für kreisende Gedanken: benennen, Abstand gewinnen, abstellen.",
+      "how": "Du gibst Gedanken ein Etikett, benennst das Gefühl dahinter und setzt vor den lautesten Gedanken den Satz „Ich habe den Gedanken, dass …“.",
+      "why": "Gefühle in Worte zu fassen dämpfte in Hirnscanner-Studien die Reaktion der Amygdala auf negative Reize. Das ist ein Laborbefund und nicht dasselbe wie „sich ruhiger fühlen“. Die Technik, Abstand zu einem Gedanken herzustellen (kognitive Defusion), verringerte in kurzen Laborstudien, wie glaubwürdig und belastend ein negativer Gedanke wirkt. Beides ist plausibel und mehrfach gezeigt, aber überwiegend in kleinen Experimenten.",
+      "evidence": "mittel bis vorläufig",
+      "sources": [
+        "Lieberman et al. 2007, Psychological Science 18(5):421–428",
+        "Torre & Lieberman 2018, Emotion Review 10(2):116–124",
+        "Masuda et al. 2004, Behaviour Research and Therapy 42(4):477–485",
+        "Levin et al. 2012, Behavior Therapy 43(4):741–756"
+      ],
+      "variants": [
+        {
+          "audio": "parken-4",
+          "script": "parken",
+          "vars": {
+            "min": 4
+          },
+          "min": 4
+        },
+        {
+          "audio": "parken-6",
+          "script": "parken",
+          "vars": {
+            "min": 6
+          },
+          "min": 6
+        },
+        {
+          "audio": "parken-10",
+          "script": "parken",
+          "vars": {
+            "min": 10
+          },
+          "min": 10
+        }
+      ]
+    },
+    {
+      "id": "kopf-leeren",
+      "cat": "schlaf",
+      "type": "tool",
+      "tool": "todo",
+      "def": 5,
+      "title": "Kopf leeren",
+      "tagline": "To-do-Liste für morgen schreiben, damit der Kopf sie nicht festhalten muss.",
+      "how": "Schreib konkret auf, was du morgen und in den nächsten Tagen erledigen musst. Je genauer, desto besser. Danach ist Schluss.",
+      "why": "In einem Schlaflabor schliefen 57 junge Erwachsene, die fünf Minuten lang eine To-do-Liste für die kommenden Tage schrieben, im Schnitt etwa neun Minuten schneller ein als die Vergleichsgruppe, die Erledigtes aufschrieb. Je konkreter die Liste, desto schneller. Ehrlich eingeordnet: eine einzelne Nacht, eine kleine Studie, keine Gruppe ganz ohne Schreiben.",
+      "evidence": "vorläufig",
+      "sources": [
+        "Scullin et al. 2018, Journal of Experimental Psychology: General 147(1):139–146"
+      ],
+      "times": [
+        3,
+        5,
+        10
+      ]
+    },
+    {
+      "id": "bodyscan",
+      "cat": "schlaf",
+      "type": "audio",
+      "def": 14,
+      "title": "Körper-Scan",
+      "tagline": "Muskeln anspannen, loslassen, durch den Körper wandern. Endet in Stille.",
+      "how": "Erst spannst du vier Muskelgruppen kurz an und lässt los, dann wanderst du mit der Aufmerksamkeit von den Füßen bis zum Kopf. Der Bildschirm bleibt dunkel.",
+      "why": "Entspannungsverfahren wie die progressive Muskelentspannung werden in der Behandlungsleitlinie der amerikanischen Schlafmedizin-Gesellschaft bei Schlafstörungen bedingt empfohlen, auf Basis weniger Studien. Ein sechswöchiger Achtsamkeitskurs verbesserte bei älteren Erwachsenen mit Schlafproblemen die Schlafqualität. Speziell für den Körper-Scan als Einschlafhilfe gibt es keine gute Einzelstudie.",
+      "evidence": "mittel bis schwach",
+      "sources": [
+        "Edinger et al. 2021, Journal of Clinical Sleep Medicine 17(2):255–262",
+        "Black et al. 2015, JAMA Internal Medicine 175(4):494–501"
+      ],
+      "variants": [
+        {
+          "audio": "bodyscan-10",
+          "script": "bodyscan",
+          "vars": {
+            "min": 10
+          },
+          "min": 10
+        },
+        {
+          "audio": "bodyscan-14",
+          "script": "bodyscan",
+          "vars": {
+            "min": 14
+          },
+          "min": 14
+        },
+        {
+          "audio": "bodyscan-20",
+          "script": "bodyscan",
+          "vars": {
+            "min": 20
+          },
+          "min": 20
+        }
+      ]
+    },
+    {
+      "id": "shuffle",
+      "cat": "schlaf",
+      "type": "audio",
+      "def": 10,
+      "title": "Gedanken-Shuffle",
+      "tagline": "Zusammenhanglose Bilder statt Gedankenketten.",
+      "how": "Du hörst einzelne Wörter und stellst dir zu jedem kurz ein Bild vor. Die Abstände werden länger, die Stimme leiser.",
+      "why": "Die Idee: Wer sich zusammenhanglose Bilder vorstellt, kann nicht gleichzeitig planen oder grübeln. Veröffentlicht ist dazu bisher nur ein Konferenzbeitrag mit 154 Studierenden: Alle Gruppen schliefen besser, ein Vorteil gegenüber der Vergleichsmethode zeigte sich nicht, und eine unbehandelte Kontrollgruppe fehlte. Probier aus, ob es bei dir wirkt; die App wertet es für dich aus.",
+      "evidence": "dünn",
+      "sources": [
+        "Beaudoin, Digdon, O'Neill & Rachor 2016, Konferenzbeitrag SLEEP 2016"
+      ],
+      "variants": [
+        {
+          "audio": "shuffle-5",
+          "script": "shuffle",
+          "vars": {
+            "min": 5
+          },
+          "min": 5
+        },
+        {
+          "audio": "shuffle-10",
+          "script": "shuffle",
+          "vars": {
+            "min": 10
+          },
+          "min": 10
+        },
+        {
+          "audio": "shuffle-15",
+          "script": "shuffle",
+          "vars": {
+            "min": 15
+          },
+          "min": 15
+        },
+        {
+          "audio": "shuffle-20",
+          "script": "shuffle",
+          "vars": {
+            "min": 20
+          },
+          "min": 20
+        }
+      ]
+    },
+    {
+      "id": "nachts",
+      "cat": "schlaf",
+      "type": "audio",
+      "def": 8,
+      "title": "Nachts wieder einschlafen",
+      "tagline": "Wenn du nachts wach liegst. Sehr leise, kurz, ohne Gong.",
+      "how": "Ein paar lange Ausatmungen mit leisem Ton, danach einzelne Wörter zum Vorstellen. Nicht auf die Uhr schauen.",
+      "why": "Kombiniert langsames Atmen mit dem Gedanken-Shuffle. Gut belegt ist der Hintergrund: Problemlösen und Gedanken über den Schlaf selbst gehören zu den stärksten Vorboten für langes Wachliegen. Die Übung lenkt davon weg. Die Kombination selbst ist nicht in Studien geprüft.",
+      "evidence": "dünn (als Kombination nicht untersucht)",
+      "sources": [
+        "Wicklow & Espie 2000, Behaviour Research and Therapy 38(7):679–693",
+        "Lemyre et al. 2020, Sleep Medicine Reviews 50:101253"
+      ],
+      "variants": [
+        {
+          "audio": "nachts-5",
+          "script": "nachts",
+          "vars": {
+            "min": 5
+          },
+          "min": 5
+        },
+        {
+          "audio": "nachts-8",
+          "script": "nachts",
+          "vars": {
+            "min": 8
+          },
+          "min": 8
+        },
+        {
+          "audio": "nachts-12",
+          "script": "nachts",
+          "vars": {
+            "min": 12
+          },
+          "min": 12
+        }
+      ]
+    },
+    {
+      "id": "entscheidung",
+      "cat": "klar",
+      "type": "audio",
+      "def": 9,
+      "title": "Entscheidungs-Klärung",
+      "tagline": "Geführte Fragen mit Denkpausen. Am Ende steht ein nächster Schritt.",
+      "how": "Kurz ankommen, dann der Reihe nach: die Entscheidung in einem Satz, der Rat an einen Freund, der Blick aus zehn Tagen, Monaten und Jahren, das Scheitern vorab durchdenken, der kleinste nächste Schritt.",
+      "why": "Menschen urteilen über die Probleme anderer klüger als über ihre eigenen. Wer sein Problem aus der Distanz betrachtet, etwa als Rat an einen Freund, schließt diese Lücke (drei Experimente, rund 700 Personen). Der Blick aus der fernen Zukunft senkt in sieben Studien die akute Belastung. Sich das Scheitern als sicher vorzustellen, bringt mehr und konkretere Gründe hervor; die oft zitierte Zahl „30 Prozent besser“ ist durch die Originalstudie allerdings nicht gedeckt. Und 15 Minuten Atemmeditation machten Studierende in hypothetischen Szenarien unabhängiger von bereits investierten Kosten; die Atemphase hier ist deutlich kürzer.",
+      "evidence": "mittel",
+      "sources": [
+        "Grossmann & Kross 2014, Psychological Science 25(8):1571–1580",
+        "Bruehlman-Senecal & Ayduk 2015, Journal of Personality and Social Psychology 108(2):356–375",
+        "Mitchell, Russo & Pennington 1989, Journal of Behavioral Decision Making 2(1):25–38",
+        "Hafenbrack, Kinias & Barsade 2014, Psychological Science 25(2):369–376"
+      ],
+      "variants": [
+        {
+          "audio": "entscheidung-6",
+          "script": "entscheidung",
+          "vars": {
+            "min": 6
+          },
+          "min": 6
+        },
+        {
+          "audio": "entscheidung-9",
+          "script": "entscheidung",
+          "vars": {
+            "min": 9
+          },
+          "min": 9
+        },
+        {
+          "audio": "entscheidung-14",
+          "script": "entscheidung",
+          "vars": {
+            "min": 14
+          },
+          "min": 14
+        }
+      ]
+    },
+    {
+      "id": "reflexion",
+      "cat": "klar",
+      "type": "audio",
+      "def": 5,
+      "title": "Tagesreflexion",
+      "tagline": "Was lief, was ist offen, was nimmst du mit.",
+      "how": "Konkrete Fragen zum heutigen Tag mit kurzen Pausen. Kein Grübeln über das Warum, nur was war und was du daraus machst.",
+      "why": "Entscheidend ist die Art des Nachdenkens: Konkretes „Was genau ist passiert, was tue ich als Nächstes“ gilt als hilfreich, abstraktes „Warum passiert mir das immer“ als Grübeln (Übersichtsarbeit). Deshalb sind die Fragen hier konkret und zeitlich begrenzt. Der Nutzen von Schreiben über Erlebtes ist in Meta-Analysen sehr klein und umstritten, erwarte davon keine Wunder. Weil abendliches Problemlösen das Einschlafen verzögern kann, wird hier nur gesammelt und nicht gelöst.",
+      "evidence": "mittel bis schwach",
+      "sources": [
+        "Watkins 2008, Psychological Bulletin 134(2):163–206",
+        "Frattaroli 2006, Psychological Bulletin 132(6):823–865",
+        "Wicklow & Espie 2000, Behaviour Research and Therapy 38(7):679–693"
+      ],
+      "variants": [
+        {
+          "audio": "reflexion-3",
+          "script": "reflexion",
+          "vars": {
+            "min": 3
+          },
+          "min": 3
+        },
+        {
+          "audio": "reflexion-5",
+          "script": "reflexion",
+          "vars": {
+            "min": 5
+          },
+          "min": 5
+        },
+        {
+          "audio": "reflexion-8",
+          "script": "reflexion",
+          "vars": {
+            "min": 8
+          },
+          "min": 8
+        }
+      ]
+    },
+    {
+      "id": "journal",
+      "cat": "klar",
+      "type": "tool",
+      "tool": "journal",
+      "title": "Entscheidungs-Journal",
+      "tagline": "Entscheidung, Erwartung und Sicherheit festhalten. Später abgleichen.",
+      "how": "Du notierst, was du entschieden hast, was du erwartest und wie sicher du bist. Zum gewählten Termin trägst du ein, was tatsächlich passiert ist.",
+      "why": "Ein Entscheidungs-Journal soll verhindern, dass man im Rückblick glaubt, man habe es „schon immer gewusst“. Wer Erwartung und Sicherheit vorher festhält, kann später ehrlich prüfen, wie gut die eigenen Einschätzungen sind. Das ist eine verbreitete Empfehlung aus der Entscheidungsforschung, aber als Methode selbst kaum in Studien geprüft.",
+      "evidence": "Praxis-Empfehlung, kaum Studien",
+      "sources": []
+    }
+  ]
+}
